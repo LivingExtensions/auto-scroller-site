@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background:  linear-gradient(135deg, #27AD8C, #1e7a64);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header .logo {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header .tagline {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.install-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #fff;
+  color: #27AD8C;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.install-btn:hover {
+  background: #0056b3;
+  color: #fff ;
+}
+
+/* Main section */
+main section {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+  margin-bottom: 15px;
+  color: #27AD8C;
+  font-size: 1.5rem;
+}
+
+/* Features list */
+.features {
+  list-style: none;
+  padding-left: 0;
+}
+
+.features li {
+  padding: 10px 0;
+}
+
+.features li:last-child {
+  border-bottom: none;
+}
+
+/* Screenshots */
+.screenshots {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start; /* aligns images to the top */
+}
+
+.screenshots img {
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  height: auto; /* keep natural aspect ratio */
+}
+
+/* Same sizes for each screenshot */
+.screenshots img {
+  width: 220px;  /* same width for all */
+  height: 220px; /* same height for all */
+  object-fit: cover; /* crop/fit properly */
+  border: 1.5px solid #333;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+u{
+  color:rgba(206, 206, 206, 0.651);
+}
+/* Ordered list for How to Use */
+ol {
+  padding-left: 20px;
+}
+
+ol li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #27AD8C;
+  margin-top: 30px;
+}
+
+footer p {
+  margin-bottom: 10px;
+  color:white;
+}
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #121212;
+    color: #eee;
+  }
+   main section {
+    background: #1e1e1e;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.6);
+  }
+
+
+  header {
+    background: #1e1e1e;
+  }
+
+  h2 {
+    color: #4dabf7;
+  }
+
+  .install-btn {
+    background: #0078d7;
+    color: #fff;
+  }
+
+  .install-btn:hover {
+    background: #005fa3;
+  }
+
+  footer {
+    background: #1e1e1e;
+  }
+}
